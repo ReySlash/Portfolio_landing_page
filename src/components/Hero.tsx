@@ -10,7 +10,7 @@ function Hero() {
       className="scroll-mt-24 flex min-h-[calc(100dvh-80px)] items-center justify-center py-6 sm:py-8"
     >
       {/* Column#1: Information */}
-      <div className="grid rounded-3xl  bg-black  shadow-[0_0_0_1px_rgba(255,255,255,0.03)] grid-cols-1 lg:grid-cols-2">
+      <div className="grid grid-cols-1 lg:grid-cols-2">
         <div className="order-last content-center lg:order-first border border-gray-800 p-4 rounded-3xl bg-linear-to-br from-gray-950 via-black to-gray-900">
           <h1 id="hero-title" className="text-center text-2xl lg:text-4xl">
             I'm a <span className="text-red-600">Full-Stack Developer.</span>
